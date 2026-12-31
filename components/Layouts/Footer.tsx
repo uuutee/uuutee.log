@@ -1,9 +1,13 @@
 import { css } from '@emotion/react'
+import { config } from '@fortawesome/fontawesome-svg-core'
 import { faGithub, faTwitter } from '@fortawesome/free-brands-svg-icons'
 import { faRss } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { FC } from 'react'
 import { AUTHOR_NAME } from '../../lib/constants'
+
+// アイコンの大きさは linkStyle の枠に合わせるため、実行時の CSS 挿入を止める
+config.autoAddCss = false
 
 const Footer: FC = () => {
   return (
